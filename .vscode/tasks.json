@@ -1,0 +1,57 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build: PyInstaller",
+			"type": "shell",
+			"command": ".\\build-dist.cmd",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Test: Unit",
+			"type": "shell",
+			"command": ".\\unit-tests.cmd",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "Test: E2E",
+			"type": "shell",
+			"command": ".\\e2e-tests.cmd ${input:e2eArgs}",
+			"options": {
+				"cwd": "${workspaceFolder}"
+			},
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "Release",
+			"type": "process",
+			"command": "powershell.exe",
+			"args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-Command", "$ErrorActionPreference = 'Stop'; & .\\release.ps1 -E2E $env:PAFPG_RELEASE_E2E -RunReleaseTests:($env:PAFPG_RELEASE_SANDBOX -eq 'yes')"],
+			"options": {
+				"cwd": "${workspaceFolder}",
+				"env": {
+					"PAFPG_RELEASE_E2E": "${input:releaseE2E}",
+					"PAFPG_RELEASE_SANDBOX": "${input:releaseSandbox}"
+				}
+			},
+			"problemMatcher": [],
+			"group": "build"
+		}
+	],
+	"inputs": [
+		{
+			"id": "e2eArgs",
+			"type": "promptString",
+			"description": "E2E parameters (e.g. Universe, filesystem --update-baselines; empty = all fixtures)",
+			"default": ""
+		},
+		{"id": "releaseE2E", "type": "pickString", "description": "Release: E2E suite (smoke = GitHub, full = private)", "options": ["none", "smoke", "full"], "default": "smoke"},
+		{"id": "releaseSandbox", "type": "pickString", "description": "Release: run the Windows Sandbox smoke test?", "options": ["no", "yes"], "default": "no"}
+	]
+}

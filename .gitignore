@@ -1,0 +1,52 @@
+# VBSS private examples/adfs/etc.
+/.private/
+
+# Databases
+/databases/**/*.db
+/databases/**/*.dat
+*.cache
+!/databases/**/*zeewolf*.db
+!/databases/**/*zeewolf*.dat
+
+# Generated output
+/.history/
+/tmp/
+/build/
+/dist/
+/.worktrees/
+
+# Test fixtures: private by default, public PNGs and WinUAE family allowlisted
+/unit-tests/fixtures/**
+!/unit-tests/fixtures/**/
+!/unit-tests/fixtures/identification/*
+!/unit-tests/fixtures/**/*.png
+!/unit-tests/fixtures/**/*.bin
+!/unit-tests/fixtures/data-frames/data_frame_cases.json
+!/unit-tests/fixtures/header/header_cases.json
+!/unit-tests/fixtures/block-repair/observations.json
+!/unit-tests/fixtures/README.md
+!/unit-tests/fixtures/integration/
+!/unit-tests/fixtures/integration/noisy-rabbit.vbss
+/unit-tests/video-fixtures/**
+
+# E2E fixtures: public cases live in the root, private cases in this directory
+/e2e-tests/fixtures/private/
+
+# e2e fixture outputs
+/e2e-tests/fixtures/*/
+/e2e-tests/fixtures/*.log
+
+# Python cache
+__pycache__/
+*.pyc
+.coverage
+.coverage.*
+htmlcov/
+
+# Local Python environment metadata
+.venv/
+*.egg-info/
+/src/vbsdecode/_mfm_accel*.so
+venv/
+env/
+*.egg

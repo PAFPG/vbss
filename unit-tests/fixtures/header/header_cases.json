@@ -1,0 +1,148 @@
+{
+  "cases": [
+    {
+      "fixture": "1.0__vbs-files__f0256.png",
+      "expected": {
+        "type_code": 1,
+        "type_name": "FileSystem Standard",
+        "name": "VBS"
+      }
+    },
+    {
+      "fixture": "1.0__vbs10_64plus4-disk-1-t2-rgb-ffv1-1__f0277.png",
+      "expected": {
+        "type_code": 2,
+        "type_name": "AmigaDOS Floppy",
+        "name": "64+4 PD Disk #1"
+      }
+    },
+    {
+      "fixture": "1__s337241__168620B.png",
+      "expected": {
+        "type_code": 2,
+        "type_name": "AmigaDOS Floppy",
+        "name": "fotaq_3"
+      }
+    },
+    {
+      "fixture": "2.0-disk__64plus4-01-03__f0048.png",
+      "expected": {
+        "type_code": 2,
+        "type_name": "AmigaDOS Floppy",
+        "name": "PD Pack #3"
+      }
+    },
+    {
+      "fixture": "3.0-ntsc__noisy-rabbit-vbs30-ntsc__f0368.png",
+      "expected": {
+        "type_code": 2,
+        "type_name": "AmigaDOS Floppy",
+        "name": "NoisyRabbit"
+      }
+    },
+    {
+      "fixture": "3.2-files_68020-compr__classes__f0247.png",
+      "expected": {
+        "type_code": 6,
+        "type_name": "FileSystem FAST Compressed",
+        "name": "ZeeWolf-Classes-68020 Compr"
+      }
+    },
+    {
+      "fixture": "3.2-files_68020-fast__classes__f0262.png",
+      "expected": {
+        "type_code": 5,
+        "type_name": "FileSystem FAST",
+        "name": "ZeeWolf-Classes-68020-Fast"
+      }
+    },
+    {
+      "fixture": "3.2-files_68k-std__classes__f0272.png",
+      "expected": {
+        "type_code": 1,
+        "type_name": "FileSystem Standard",
+        "name": "ZeeWolf-Classes"
+      }
+    },
+    {
+      "fixture": "check_frame_0256.png",
+      "expected": {
+        "type_code": 1,
+        "type_name": "FileSystem Standard",
+        "name": "VBS"
+      }
+    },
+    {
+      "fixture": "fotaq_3__frame0101A_field.png",
+      "expected": {
+        "type_code": 2,
+        "type_name": "AmigaDOS Floppy",
+        "name": "fotaq_3"
+      }
+    },
+    {
+      "fixture": "pang__pang-ndos-q22__f0446.png",
+      "expected": {
+        "type_code": 2,
+        "type_name": "AmigaDOS Floppy",
+        "name": "NDOS"
+      }
+    },
+    {
+      "fixture": "vbs1-normal__fotaq_3__943A.png",
+      "expected": {
+        "type_code": 2,
+        "type_name": "AmigaDOS Floppy",
+        "name": "fotaq_3"
+      }
+    },
+    {
+      "fixture": "vbs1-ntsc-in-pal__noisy-rabbit__501A.png",
+      "expected": {
+        "type_code": 2,
+        "type_name": "AmigaDOS Floppy",
+        "name": "NoisyRabbit"
+      }
+    },
+    {
+      "fixture": "VBS2-normal-composite__s001650__825A.png",
+      "expected": {
+        "type_code": 2,
+        "type_name": "AmigaDOS Floppy",
+        "name": "Disk2"
+      }
+    },
+    {
+      "fixture": "vhs_file_01_with_tbc-3653.png",
+      "expected": {
+        "type_code": 2,
+        "type_name": "AmigaDOS Floppy",
+        "name": "fotaq_3"
+      }
+    },
+    {
+      "fixture": "workbench__workbench__f0284.png",
+      "expected": {
+        "type_code": 2,
+        "type_name": "AmigaDOS Floppy",
+        "name": "Copy_of_Workbench1.3"
+      }
+    },
+	{
+      "fixture": "kaseta-nr-1-vr1100-gvusb-cvbs__s197830__98915A.png",
+      "expected": {
+        "type_code": 2,
+        "type_name": "AmigaDOS Floppy",
+        "name": "Extras 1.3"
+      }
+    },
+	{
+      "fixture": "VBS3-normal__s004236__2118A.png",
+      "expected": {
+        "type_code": 2,
+        "type_name": "AmigaDOS Floppy",
+        "name": "unknown"
+      }
+    }
+  ]
+}
