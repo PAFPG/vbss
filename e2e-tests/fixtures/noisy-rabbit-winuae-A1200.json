@@ -1,0 +1,42 @@
+{
+  "md5": "f4a1c50cc1475c13b8600ef9dfdc2bea",
+  "args": [
+    "--max-backups",
+    "1",
+    "--no-repair"
+  ],
+  "vbs_ok_blocks": 15040,
+  "vbs_missed_blocks": 0,
+  "vbs_blocks_ok_crc": 15040,
+  "vbs_blocks_bad_crc": 0,
+  "mfm_crc_ok": 1760,
+  "mfm_bad_crc": 0,
+  "disk_sectors_ok": 1760,
+  "disk_sectors_bad": 0,
+  "timeout": 120,
+  "mfm_sectors_missing": 0,
+  "disk_sectors_missing": 0,
+  "disk_sectors_unrecovered": 0,
+  "backup_names": [
+    "NoisyRabbit"
+  ],
+  "output_absent": [
+    "Bad sector list:",
+    "Missing full data frames:",
+    "Tracks missing:"
+  ],
+  "timings": {
+    "zeewolf-pc": {
+      "total": 8.940848500002176,
+      "sampling": 5.516
+    },
+    "ktw-az-057": {
+      "total": 11.344042699958663,
+      "sampling": 7.057
+    }
+  },
+  "recognized_track_range": {
+    "start": 0,
+    "count": 160
+  }
+}

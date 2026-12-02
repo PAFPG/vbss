@@ -1,0 +1,95 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vbss"
+version = "1.0.0"
+description = "Video Backup System Salvager"
+readme = { file = "README.md", content-type = "text/markdown" }
+license = "MIT"
+license-files = ["LICENSE", "THIRD-PARTY-NOTICES.md"]
+authors = [
+    { name = "Polish Amiga Floppy Preservation Group" },
+]
+maintainers = [
+    { name = "ZeeWolf", email = "zeewolf16@gmail.com" },
+]
+classifiers = [
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: System :: Archiving :: Backup",
+]
+keywords = ["adf", "amiga", "data recovery", "floppy disk", "vhs", "video backup"]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=2.0",
+    "Pillow",
+    "opencv-python",
+    "backports.zstd; python_version < '3.14'",
+]
+
+[project.urls]
+Homepage = "https://github.com/PAFPG/vbss"
+Documentation = "https://github.com/PAFPG/vbss#readme"
+Repository = "https://github.com/PAFPG/vbss"
+Issues = "https://github.com/PAFPG/vbss/issues"
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "setuptools>=77",
+    "pre-commit>=4.0",
+    "ruff>=0.11",
+    "vulture>=2.16",
+    "Cython>=3.0",
+]
+
+[project.scripts]
+vbs = "vbsdecode.cli_entrypoint:main"
+vbss = "vbsdecode.cli_entrypoint:main"
+vbse = "vbsdecode.encoder.cli_encode:main"
+adfid = "vbsdecode.cli_adf_ident:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.data-files]
+"share/vbss/media" = ["media/logo-filled-128x128.png"]
+
+[tool.pytest.ini_options]
+testpaths = ["unit-tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = [
+    ".agents",
+    "build",
+    "scripts",
+    "vbss",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "C90", "PLR0912", "PLR0913", "PLR0915"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 15
+
+[tool.ruff.lint.pylint]
+max-args = 10
+max-branches = 20
+max-statements = 75
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+line-ending = "auto"

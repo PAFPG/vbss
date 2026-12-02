@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {
+      "fixture": "classes-fast.png",
+      "decoder": "fast-rs",
+      "anchor_xs": [49, 225, 401, 577],
+      "y0": 13,
+      "y1": 557,
+      "expected": {
+        "block_numbers": [249, 250, 251],
+        "top_shift": 2,
+        "score": [2, 4, -250, -251]
+      }
+    },
+    {
+      "fixture": "classes-fast-comp.png",
+      "decoder": "fast-rs",
+      "anchor_xs": [49, 225, 401, 577],
+      "y0": 13,
+      "y1": 557,
+      "expected": {
+        "block_numbers": [17, 18, 19],
+        "top_shift": 2,
+        "score": [2, 4, -18, -19]
+      }
+    }
+  ]
+}

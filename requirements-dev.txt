@@ -1,0 +1,2 @@
+# Development dependencies are declared in [project.optional-dependencies].dev.
+-e .[dev]

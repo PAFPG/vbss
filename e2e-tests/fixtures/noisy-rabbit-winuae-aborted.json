@@ -1,0 +1,41 @@
+{
+  "md5": "4e16536712e2a34cf8a2632450a06338",
+  "args": [
+    "--max-backups",
+    "1",
+    "--no-repair"
+  ],
+  "interrupted": true,
+  "vbs_ok_blocks": 282,
+  "vbs_missed_blocks": 0,
+  "vbs_blocks_ok_crc": 282,
+  "vbs_blocks_bad_crc": 0,
+  "mfm_crc_ok": 33,
+  "mfm_bad_crc": 0,
+  "disk_sectors_ok": 33,
+  "disk_sectors_bad": 0,
+  "timeout": 120,
+  "mfm_sectors_missing": 1727,
+  "disk_sectors_missing": 1727,
+  "disk_sectors_unrecovered": 1727,
+  "backup_names": [
+    "NoisyRabbit"
+  ],
+  "allowed_missing_tracks": [
+    2
+  ],
+  "timings": {
+    "zeewolf-pc": {
+      "total": 4.0234797000011895,
+      "sampling": 0.991
+    },
+    "ktw-az-057": {
+      "total": 5.254964800027665,
+      "sampling": 0.937
+    }
+  },
+  "recognized_track_range": {
+    "start": 0,
+    "count": 4
+  }
+}

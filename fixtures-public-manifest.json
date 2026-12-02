@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "fixture_collection": "vbs-public-test-fixtures",
+  "copyright_holder": "Polish Amiga Floppy Preservation Group",
+  "license": "CC0-1.0",
+  "provenance_confirmed": "2026-07-29",
+  "png_fixture_set": {
+    "id": "decoder-png-regressions",
+    "logical_name": "Decoder PNG regression fixtures and companion metadata",
+    "source": "Frames extracted by PAFPG from recordings it owns"
+  },
+  "known_sector_fixture_set": {
+    "id": "known-sector-patterns",
+    "logical_name": "Known-sector repair patterns",
+    "source": "Known-sector test patterns generated or captured by PAFPG"
+  },
+  "expectations": {
+    "unit_integration_track_payload_sha256": {
+      "0": "de4189b9257b800c0ef51824fadfc6116a392e71e753d4195273bcb94b8ef4ad",
+      "1": "0b015e39ffca2ffecf57d9985cc321b79fd51d3b2a275c589175ad2d31694bc8"
+    }
+  },
+  "files": [
+    {
+      "path": "e2e-tests/fixtures/noisy-rabbit-winuae-A1200.avi",
+      "role": "e2e-video",
+      "size": 11414016,
+      "sha256": "b32490f3074f545c4666019fe38ff19f304100313f676affc52ee18f8fecd3d6"
+    },
+    {
+      "path": "e2e-tests/fixtures/noisy-rabbit-winuae-A1200.json",
+      "role": "e2e-expectations",
+      "size": 872,
+      "sha256": "1fdb333d805b70f17278dabfe9ee5705e91d69862f3ff467854eba3a41170100"
+    },
+    {
+      "path": "e2e-tests/fixtures/noisy-rabbit-winuae-aborted.avi",
+      "role": "e2e-interrupted-video",
+      "size": 1003008,
+      "sha256": "89c45eaddda06d3ae9f0b778bfe51c0a3e81bb4623da90fe5de282c7ab501e86"
+    },
+    {
+      "path": "e2e-tests/fixtures/noisy-rabbit-winuae-aborted.json",
+      "role": "e2e-interrupted-expectations",
+      "size": 829,
+      "sha256": "d4684b35479ed85f5c1bb788210ff2a8801902c1647c91ada6d09cca96acec41"
+    },
+    {
+      "path": "unit-tests/fixtures/block-repair/observations.json",
+      "role": "block-repair-observations",
+      "size": 13881,
+      "sha256": "09bd061c77869fda8fa0e7f6742f7fcdaad78d50d509c14a6dd18ea88ceddbb8"
+    },
+    {
+      "path": "unit-tests/fixtures/integration/noisy-rabbit.vbss",
+      "role": "unit-integration-metadata",
+      "size": 659604,
+      "sha256": "9c9a23e65d1df75c6095d0fc59f934956ca676eb689a815a6d9f5755bcb19a54"
+    },
+    {"path":"unit-tests/fixtures/block-repair/standard-jitter-typy-frame-910.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":8090,"sha256":"76e2fc5749aaf1bdaddde1b32a50a97b30bdfbcf1f557b87b5a7b8581143c1e5"},
+    {"path":"unit-tests/fixtures/data-frames/_frame0161.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":17042,"sha256":"4ec3753b3fac0b011dab1ef5dec5b6d89e61b399784304288073c1c7bcd0b6ff"},
+    {"path":"unit-tests/fixtures/data-frames/2.0-files__vbs20_files__f0825.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":26528,"sha256":"12188d83d97e940f430e022fab0f07294c037d8a47f1d932a9743da1fdd8a5f2"},
+    {"path":"unit-tests/fixtures/data-frames/classes-fast.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":19006,"sha256":"1e2638e763166a063b2aff6eb620a82525e2dc1b4c5db9f143f5c2f7f3818ccb"},
+    {"path":"unit-tests/fixtures/data-frames/classes-fast-comp.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":19016,"sha256":"a8bd2eaa8e701562a3c3e934089ae0bf2de6c0b9c63b68dfb5dd4d66003f0cbc"},
+    {"path":"unit-tests/fixtures/data-frames/detail_0280.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":3365,"sha256":"4675db5836e991493059121f83fae4da51c21e955e5b3e6960647bcce13e099b"},
+    {"path":"unit-tests/fixtures/data-frames/pang_progressive_md5_18520406d47892ba9a1454ce1324ff99-3333.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":138796,"sha256":"f40be237eb15d22c953521f8cc64425c9a02f49f8bd26a4aa7b69f24a7c10232"},
+    {"path":"unit-tests/fixtures/data-frames/vbs1-normal__985B_data0.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":112840,"sha256":"61dc874b39e0f4aa5e1b4fd831e3c750d38ce35fb749e5abda78d1622a2f016f"},
+    {"path":"unit-tests/fixtures/data-frames/vbs1-normal__986A_data1.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":111451,"sha256":"df4d8491a538d3bd9a29a57afd296547908a8720d0b8b91bb75ff8973465674c"},
+    {"path":"unit-tests/fixtures/header/1.0__vbs10_64plus4-disk-1-t2-rgb-ffv1-1__f0277.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":1001,"sha256":"1a77e993ce86e22deaf899c74b222a8deaeabde19467bc7903809360b8c899b8"},
+    {"path":"unit-tests/fixtures/header/1.0__vbs-files__f0256.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":9135,"sha256":"777bbb7085c6c00787f27461056236e0391a6583ac78c5f6f507278cd547163f"},
+    {"path":"unit-tests/fixtures/header/1__s337241__168620B.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":96734,"sha256":"890b39ac3a37a09b7fb3d80f226b492b32a17f7291e68ba70abf4d7de7cbbcfe"},
+    {"path":"unit-tests/fixtures/header/2.0-disk__64plus4-01-03__f0048.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":976,"sha256":"ea373c036163a45fbacc2c217a92f3160a5fed169d5ee527d42c67e50208c92a"},
+    {"path":"unit-tests/fixtures/header/3.0-ntsc__noisy-rabbit-vbs30-ntsc__f0368.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":10553,"sha256":"8ccd284289246ec09fbd8e6c6c663951367080b274a50c9370327b76064673c1"},
+    {"path":"unit-tests/fixtures/header/3.2-files_68020-compr__classes__f0247.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":1689,"sha256":"c2a4c9cceb1e5a023ae03063122cd85cbf121001c9f5d60936215d00988d4a61"},
+    {"path":"unit-tests/fixtures/header/3.2-files_68020-fast__classes__f0262.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":1688,"sha256":"dc8a7e8e4389843495daa464a612e20aa3ce0f7576af31831bd982a61beed843"},
+    {"path":"unit-tests/fixtures/header/3.2-files_68k-std__classes__f0272.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":1403,"sha256":"cdf8cc722c8fdd4bafce0d1278e11c4343941ca3264590e6d0e747f6d746dc8b"},
+    {"path":"unit-tests/fixtures/header/check_frame_0256.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":895,"sha256":"b7cf08197d9677341669c6eb58f99d23dea7aebfec01afbf9c8488d18383c104"},
+    {"path":"unit-tests/fixtures/header/fotaq_3__frame0101A_field.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":948,"sha256":"ab2fb28aa1a5d4b4adfb969518fc260ea3f18c891d4a5eb922210ab253ff9fc4"},
+    {"path":"unit-tests/fixtures/header/kaseta-nr-1-vr1100-gvusb-cvbs__s197830__98915A.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":76880,"sha256":"280b2893a988c83b66d612fac6a5bcae9bcdc8c2b9d6742ebd30fddf1774cf01"},
+    {"path":"unit-tests/fixtures/header/long-header-318.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":723685,"sha256":"7a0ac72df957cc3a4f0ac8b078f53e0969ed9024636681765e4623e4886dfc3e"},
+    {"path":"unit-tests/fixtures/header/pang__pang-ndos-q22__f0446.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":1249,"sha256":"aacfda90755a4ff47ba08eab8a4f850f1c110bf18e76421073ece751922c78f9"},
+    {"path":"unit-tests/fixtures/header/startech-comp-philips-vhs3-1__s000317__158B.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":77082,"sha256":"a8f04ca12f8e8cd5835953ac44f9ea3105082cad61e2d59cac23be1a4c173410"},
+    {"path":"unit-tests/fixtures/header/vbs1-normal__fotaq_3__943A.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":85584,"sha256":"96849e1479e63e0fae3016c95505a1c2c5f61f4a63740b66cda2e8367ef9272a"},
+    {"path":"unit-tests/fixtures/header/vbs1-ntsc-in-pal__noisy-rabbit__501A.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":978,"sha256":"376ad72c92f56de196311a75a0f94f6954988587cb1b56e1361aed9acde84d50"},
+    {"path":"unit-tests/fixtures/header/VBS2-normal-composite__s001650__825A.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":109794,"sha256":"2548599b4237a8bfa87ebe5726633eda1f45a2200dae8441d4adefcc3091976a"},
+    {"path":"unit-tests/fixtures/header/VBS3-normal__s004236__2118A.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":95359,"sha256":"eccf3e0510b0361987fb78dd57a527b06b7857006464c179cbaf9af1218ba148"},
+    {"path":"unit-tests/fixtures/header/vhs_file_01_with_tbc-3653.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":361233,"sha256":"792574ed7fb9c0c581f054fe569ea59733249608320ac6304489fa5b0fdff1b2"},
+    {"path":"unit-tests/fixtures/header/workbench__workbench__f0284.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":1480,"sha256":"3360136c8a40820a54ea7bea417d60b8ad9541197fbbcc5681332d67a842733d"},
+    {"path":"unit-tests/fixtures/sequence-classifier/startech-f0140.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":476235,"sha256":"245c59c3112427191b27bcf215d18801ac958493e3fd8c7295e415244c7a6000"},
+    {"path":"unit-tests/fixtures/sequence-classifier/startech-f0145.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":552595,"sha256":"7d1b2d655884ea38279280a59e5ced1dd062c6415193149d8942f00077e478fa"},
+    {"path":"unit-tests/fixtures/sequence-classifier/startech-f0407.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":481701,"sha256":"dd1f67a3ea95bb303f9c43520c6bcc74b0ba1d712c973436012d863239e3257d"},
+    {"path":"unit-tests/fixtures/sequence-classifier/startech-f0425.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":487848,"sha256":"06c7240848b57cae249a9fd5068d90e62b3159f934a4d12ba949c48b4c1e5661"},
+    {"path":"unit-tests/fixtures/sync/1__s337240__168620A.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":114172,"sha256":"5ced180e1087e8af2d3ffdfc361e7af43d2162f77fc439016895e858bd25e589"},
+    {"path":"unit-tests/fixtures/sync/errorsync_frame_0520.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":27607,"sha256":"e1a42231fe3ca733620c54dde026e33782734b4e21169edf821f28b8afc8cd84"},
+    {"path":"unit-tests/fixtures/sync/fotaq_3_md5_08a8d4e25e8f41c5914055ca0f641785-100.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":631766,"sha256":"4384d81d064f32721c3c6741a67e2db1e8d5a07448da53a5ecb1a4abaf1116ef"},
+    {"path":"unit-tests/fixtures/sync/frame_0253.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":1554,"sha256":"18df298c9967702b9e0f7623fcecb3d4a84555f4298038edd687c23e499e50a9"},
+    {"path":"unit-tests/fixtures/sync/startech-comp-philips-vhs3-1__s000315__157B.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":114733,"sha256":"77265a8824cbf70ba029bce4dc3e691a9062c228b61fadcc36406e61245fd9eb"},
+    {"path":"unit-tests/fixtures/sync/startech-comp-philips-vhs3-1__s000316__158A.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":117804,"sha256":"d5eed0f26dcd52f12727b24db8a264cd9e806ac6e5d5baf0672528075f67b881"},
+    {"path":"unit-tests/fixtures/sync/vbs1-normal__942B_sync.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":121075,"sha256":"8456be6dabfce89fb5275d242692ac67bde0d7659199dc8f795197b57ce94c60"},
+    {"path":"unit-tests/fixtures/sync/VBS1-normal-errorsync.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":733472,"sha256":"45a216c169318ca1168b40d0740d52485f15fdbb5d7bf56b4d2f370e32bb81ce"},
+    {"path":"unit-tests/fixtures/visual-headers/fotaq_3_md5_08a8d4e25e8f41c5914055ca0f641785-20.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":283523,"sha256":"7723ee7df32ceb6887be757db6249b651eff73986404d80c86038e6253e64658"},
+    {"path":"unit-tests/fixtures/visual-headers/frame_0200.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":2240,"sha256":"966b9664010e8bfdf1b5835ad79e4c86f85dcf83c6de0e8ee9804bce68bd8a5f"},
+    {"path":"unit-tests/fixtures/visual-headers/noisy-rabbit-startech-comp-philips-140.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":476235,"sha256":"245c59c3112427191b27bcf215d18801ac958493e3fd8c7295e415244c7a6000"},
+    {"path":"unit-tests/fixtures/visual-headers/VBS2-normal-composite-30806.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":574443,"sha256":"897c3861f4c8a7c03f3bc858aff8a56f930157a1c44a89419b6e357639eb0c81"},
+    {"path":"unit-tests/fixtures/visual-headers/VBS2-normal-composite-721.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":524919,"sha256":"44fd828e948b29d02c9de2433356aad33b534b80e6e494c1f39bc3831d2cf4a5"},
+    {"path":"unit-tests/fixtures/visual-headers/VBS3-normal__2111_visual_header.png","fixture_set":"decoder-png-regressions","role":"png-regression-fixture","size":581095,"sha256":"acd4019678e28b2c11184424d7f3a5a588515ff2daf77726b4920ac47b476ddf"},
+    {"path":"unit-tests/fixtures/data-frames/data_frame_cases.json","fixture_set":"decoder-png-regressions","role":"png-companion-metadata","size":581,"sha256":"9ebf37cc2efd28b628a34a69ae7c05cb9ab012d0c849feea557b58fecfa3dfb4"},
+    {"path":"unit-tests/fixtures/header/header_cases.json","fixture_set":"decoder-png-regressions","role":"png-companion-metadata","size":3465,"sha256":"b1306cb81784ff3169214b33555fbd41f9edbfc616346634cb1ab7f7798143d0"},
+    {"path":"unit-tests/fixtures/known-sector/alien-breed-ii-sector-0725-d34.bin","fixture_set":"known-sector-patterns","role":"known-sector-corrupted-pattern","size":512,"sha256":"6f8b4429664502a2ea4693daa045cc75da3900f7906107870677fb6e5045e822"},
+    {"path":"unit-tests/fixtures/known-sector/workbench30-sector-0719-grouped-d2.bin","fixture_set":"known-sector-patterns","role":"known-sector-corrupted-pattern","size":512,"sha256":"63f63e5dd210029dbab0b307e5bcca12945d7e3c1a86c9fc240906ae3cf23acd"}
+  ]
+}

@@ -1,0 +1,3 @@
+# Fixture manifests hash the files byte for byte (fixtures-public-manifest.json), so keep them LF on every platform
+/unit-tests/fixtures/**/*.json text eol=lf
+/e2e-tests/fixtures/**/*.json text eol=lf

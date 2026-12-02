@@ -1,0 +1,9 @@
+include LICENSE
+include README.md
+include pyproject.toml
+include setup.py
+include vbss.py
+include vbse.py
+include adfid.py
+include media/logo-filled-128x128.png
+recursive-include src/vbsdecode *.py *.pyx *.c
